@@ -1,0 +1,26 @@
+name: GradientNick
+version: 1.0.0
+main: com.dsamc.gradientnick.GradientNickPlugin
+api-version: '1.21'
+author: Codex
+description: Lightweight gradient nickname plugin with DeluxeMenus-friendly commands.
+softdepend:
+  - Essentials
+commands:
+  gradientnick:
+    aliases: [gnick, gnicks]
+    description: Gradient nickname commands.
+    usage: /gradientnick
+permissions:
+  gradientnick.use:
+    description: Allows players to use gradient nicknames.
+    default: op
+  gradientnick.reload:
+    description: Allows reloading the plugin config.
+    default: op
+  gradientnick.admin:
+    description: Allows clearing another player's nickname.
+    default: op
+  gradientnick.gradient.*:
+    description: Access to all configured gradients.
+    default: op

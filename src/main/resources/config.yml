@@ -1,0 +1,34 @@
+messages:
+  no-permission: "&cYou do not have permission."
+  no-gradient-permission: "&cYou cannot use that gradient."
+  invalid-gradient: "&cThat gradient does not exist."
+  empty-nickname: "&cYour nickname cannot be empty."
+  too-long: "&cNicknames may only be %max% visible characters."
+  applied: "&aApplied &f%gradient% &ato &f%nickname%&a."
+  applied-raw: "&aApplied your custom formatted nickname: &f%nickname%&a."
+  cleared: "&eYour gradient nickname was cleared."
+  cleared-other: "&aCleared &f%player%&a's gradient nickname."
+  player-not-found: "&cThat player is not online."
+  reloaded: "&aGradientNick config reloaded."
+
+gradients:
+  sunset:
+    permission: "gradientnick.gradient.sunset"
+    colors:
+      - "#ff512f"
+      - "#dd2476"
+  ocean:
+    permission: "gradientnick.gradient.ocean"
+    colors:
+      - "#2193b0"
+      - "#6dd5ed"
+  lime:
+    permission: "gradientnick.gradient.lime"
+    colors:
+      - "#56ab2f"
+      - "#a8e063"
+  royal:
+    permission: "gradientnick.gradient.royal"
+    colors:
+      - "#654ea3"
+      - "#eaafc8"

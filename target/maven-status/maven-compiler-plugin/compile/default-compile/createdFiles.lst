@@ -1,0 +1,10 @@
+com\dsamc\gradientnick\PlayerListener.class
+com\dsamc\gradientnick\command\GradientNickCommand.class
+com\dsamc\gradientnick\service\NicknameService.class
+com\dsamc\gradientnick\GradientNickPlugin.class
+com\dsamc\gradientnick\model\GradientDefinition.class
+com\dsamc\gradientnick\service\GradientFormatter.class
+com\dsamc\gradientnick\data\NicknameStore.class
+com\dsamc\gradientnick\model\StoredNickname.class
+com\dsamc\gradientnick\service\NicknameService$ApplyResult.class
+com\dsamc\gradientnick\hook\EssentialsHook.class
